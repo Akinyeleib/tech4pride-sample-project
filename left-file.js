@@ -1,7 +1,7 @@
 // sample file
 
 const debit = (userId, amount) => {
-    return "Account debited"
+    return "This account has been debited"
 }
 
 const credit = (userId, amount) => {
