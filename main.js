@@ -8,3 +8,6 @@ const credit = (userId, amount) => {
     return "Account debited"
 }
 
+const transfer = (userId, amount) => {
+    return "Account debited"
+}
