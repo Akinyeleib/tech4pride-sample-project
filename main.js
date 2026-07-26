@@ -1,4 +1,4 @@
-// sample file
+// sample file from left branch
 
 const debit = (userId, amount) => {
     return "Account debited"
