@@ -1,6 +1,10 @@
 // sample file
 
-const debit (userId, amount) => {
+const debit = (userId, amount) => {
+    return "Account debited"
+}
+
+const credit = (userId, amount) => {
     return "Account debited"
 }
 
