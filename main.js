@@ -1,4 +1,4 @@
-// sample file from left branch
+// sample file after harmonisation
 
 const debit = (userId, amount) => {
     return "Account debited"
